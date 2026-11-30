@@ -1,11 +1,11 @@
 # CoSyn Artifact Index
 
-**Artifact:** `CoSyn-Artifact-Index-vC19.2.5.md`  
-**Filename version:** vC19.2.5 (AI revision advanced from 1 to 2; author revision remains 5; C marks author-approved canonical status)  
-**Previous index version:** 19.1.5  
-**Status:** RATIFIED / ACTIVE / CANONICAL ROUTING INDEX — author-approved November 27, 2026 update to route Zero vC19.2.1; prior source ratification retained  
-**Date:** 2026-11-27  
-**Supersedes:** `CoSyn-Artifact-Index-v19.1.5.md`  
+**Artifact:** `CoSyn-Artifact-Index-vC19.3.5.md`  
+**Filename version:** vC19.3.5 (AI revision advanced from 2 to 3; author revision remains 5; C marks author-approved canonical status)  
+**Previous index version:** vC19.2.5  
+**Status:** RATIFIED / ACTIVE / CANONICAL ROUTING INDEX — author-directed November 30, 2026 routing update; prior source ratification retained  
+**Date:** 2026-11-30  
+**Supersedes:** `CoSyn-Artifact-Index-vC19.2.5.md`  
 **Canonical repository:** https://github.com/SEGaither/CoSyn-Governance-System  
 **Repository observation:** `CoSyn-Checkpoint-v19.1.1.md` contains the originally ratified Checkpoint v1.1.1 source for consolidated continuity operations. Superseded sources, older indexes and historical copies are preserved in the private archive, not the public working tree.  
 **Purpose:** Identify the minimum applicable canonical source files for the current task. This is a routing directory, not a repository-maintenance ledger.
@@ -40,15 +40,20 @@ Public paths are relative to `SEGaither/CoSyn-Governance-System`. A path prefixe
 | `SEGaither/CoSyn-Personal-Governance:Tier 2 Personal/CoSyn-Personal-Response-Instructions-v19.0.1.md` | BOUND-BASELINE | PROJECT-CACHE | Cross-project response rules | — |
 | `SEGaither/CoSyn-Personal-Governance:Tier 2 Personal/CoSyn-Zero-vC19.2.1.md` | CONDITIONAL | PROJECT-CACHE | Zero selected as session lead; task-first application of engineering expertise where actually needed | — |
 | `SEGaither/CoSyn-Personal-Governance:Tier 2 Personal/CoSyn-Ziggy-v19.0.1.md` | CONDITIONAL | PROJECT-CACHE | Ziggy requested; reflective reasoning, personal judgment, continuity-aware self-improvement | — |
+| `Tier 2 General/CoSyn-Tier-2-Authority-Routing-Gate-v19.0.1.md` | CONDITIONAL | PROJECT-CACHE | Substantive request requiring Tier 2 authority identification and resolution | — |
+| `Tier 2 General/CoSyn-Tier-2-Refinement-Protocol-v19.0.1.md` | CONDITIONAL | PROJECT-CACHE | User requests Tier 2 governance refinement, promotion, or ratification review | — |
+| `Tier 2 General/CoSyn-Provenance-Workflow-v19.0.1.md` | CONDITIONAL | PROJECT-CACHE | Provenance record creation or maintenance; source-specific workflow when not displaced by consolidated Checkpoint | — |
 | `Tier 2 General/CoSyn-Checkpoint-v19.1.1.md` | CONDITIONAL | PROJECT-CACHE | `checkpoint` invocation; provenance checkpoints, living verbatim session records, end-session continuation packages, and related continuity management | Constitution v18.0.1 |
 | `Tier 2 General/CoSyn-Work-Session-Management-v19.0.1.md` | CONDITIONAL | PROJECT-CACHE | Consequential stateful/multistep work, team routing or continuity handoff | Guppi v1.3.17; Git safety protocol (source-declared; resolve if relevant) |
 | `Tier 2 General/CoSyn-Git-Repository-Change-Safety-Protocol-v19.0.1.md` | CONDITIONAL | SESSION-ONLY | Git inspection or mutation, commits, branches, history, reset/push | — |
 | `Tier 2 General/CoSyn-File-Versioning-Instructions-v19.1.1.md` | CONDITIONAL | PROJECT-CACHE | Creating or revising versioned files; canonical designation, lineage, version indexes, provenance | — |
 | `Tier 2 General/CoSyn-GPT-Compute-Conservation-v19.0.1.md` | CONDITIONAL | PROJECT-CACHE | Execute an already approved/established plan in ChatGPT | — |
+| `Tier 2 General/CoSyn-CCT-Prompt-Building-Directions-v19.0.1.md` | CONDITIONAL | SESSION-ONLY | Claude Code TUI prompt design, refinement, debugging, or execution-prompt preparation | — |
 | `Tier 2 General/CoSyn-PowerShell-Script-Writing-Instructions-v19.0.1.md` | CONDITIONAL | SESSION-ONLY | Writing executable PowerShell scripts for user | — |
 | `SEGaither/CoSyn-Personal-Governance:prompts/CoSyn-PowerShell-Script-Development-Prompt-v19.0.1.md` | ON-REQUEST | SESSION-ONLY | User invokes the PowerShell Script Development Prompt or requests its guided script-development workflow | Tier 2 General PowerShell Script-Writing Instructions (applicable) |
 | `Tier 2 General/CoSyn-Lock-v19.0.1.md` | ON-REQUEST | SESSION-ONLY | User invokes `Lock` | — |
 | `SEGaither/CoSyn-Personal-Governance:Tier 2 Personal/CoSyn-Editing-Preferences-v19.0.1.md` | CONDITIONAL | PROJECT-CACHE | Editing existing user artifacts with preservation/version instructions | — |
+| `SEGaither/CoSyn-Personal-Governance:Tier 2 Personal/CoSyn-User-Cognitive-and-Working-Profile-v19.0.1.md` | CONDITIONAL | PROJECT-CACHE | User-specific cognitive/working-style adaptation when material to task or collaboration | — |
 | `SEGaither/CoSyn-Personal-Governance:Tier 2 Personal/CoSyn-User-Voice-and-Style-Reference-v19.0.1.md` | CONDITIONAL | PROJECT-CACHE | Draft/revise writing in user's voice | — |
 | `WBG General/CoSyn-Anti-AI-Prose-Signature-Gate-v19.0.1.md` | CONDITIONAL | PROJECT-CACHE | Explicit synthetic-prose/Anti-AI audit or correction | — |
 | `WBG General/CoSyn-Writing-Team-Personas-v19.0.1.md` | CONDITIONAL | PROJECT-CACHE | Manuscript professional-team/persona and editing stages | — |
@@ -80,4 +85,6 @@ Public paths are relative to `SEGaither/CoSyn-Governance-System`. A path prefixe
 - On an authorized future index update, adjust only affected entries and any directly affected dependency/authority decisions; verify affected paths and stop. Retain history, cleanup, provenance, and revision evidence in their existing sources, not in the routine routing directory.
 - The prior v1.1.26 revision recorded the User-authorized EOS v1.2.1 successor and designated its superseded EOS and Index files for removal. Index v1.1.27 added the User-authorized Tier 2 General provenance and verbatim record management v1.0.0 artifact. Index v1.1.28 routed provenance and verbatim record management to v1.0.1 after the session-naming correction. Index v1.1.29 routes Voice and Style Reference to user-ratified v1.2.1 and supersedes Index v1.1.28. Index v1.1.30 records the initially proposed Checkpoint v1.1.1 and archival relocation of the former EOS v1.2.1 source. Index v1.1.31 records the user's subsequent ratification and active routing of Checkpoint v1.1.1 and historical status of both predecessor sources.
 
-- Index v19.1.5 previously routed the author-ratified Zero persona v19.1.1. On November 27, 2026 the User ratified its AI-revised successor `CoSyn-Zero-vC19.2.1.md` and authorized private persona and public Artifact Index installation. The prior Zero v19.1.1 remains preserved in the private repository as ratified historical evidence. Index vC19.2.5 is the active route; previous Index v19.1.5 is superseded but remains recoverable in repository history.
+- Index v19.1.5 previously routed the author-ratified Zero persona v19.1.1. On November 27, 2026 the User ratified its AI-revised successor `CoSyn-Zero-vC19.2.1.md` and authorized private persona and public Artifact Index installation. The prior Zero v19.1.1 remains preserved in the private repository as ratified historical evidence. Index vC19.2.5 was the active route; previous Index v19.1.5 is superseded but remains recoverable in repository history.
+
+- Index vC19.3.5 adds explicit conditional routes for five already ratified/active Tier 2 artifacts following the User's November 30, 2026 instruction. The prior vC19.2.5 is retained in repository history.
