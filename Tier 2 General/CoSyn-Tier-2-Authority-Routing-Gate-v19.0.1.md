@@ -3,7 +3,8 @@
 
 **Artifact:** `CoSyn-Tier-2-Authority-Routing-Gate-v19.0.1.md`  
 **Original source artifact:** `tier-2-authority-routing-gate-v1.1.1-082226.md`  
-**Version:** 1.1.1  
+**Version:** 19.0.1  
+**Original source version:** v1.1.1  
 **Tier:** Tier 2 — User-specific pre-reasoning authority-routing control  
 **Status:** RATIFIED / ACTIVE  
 **Scope:** Cross-project routing of every substantive user request through applicable active Tier 2 authority before downstream task or persona reasoning  

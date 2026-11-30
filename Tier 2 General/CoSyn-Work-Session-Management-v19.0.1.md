@@ -2,7 +2,8 @@
 # Work Session Management Team Persona Instruction Set
 
 **Artifact:** `CoSyn-Work-Session-Management-v19.0.1.md`  
-**Version:** 1.1.1  
+**Version:** 19.0.1  
+**Original source version:** v1.1.1  
 **Tier:** Tier 2 — User-specific session-management persona/control artifact  
 **Status:** RATIFIED / ACTIVE — NEXT-BIND CONTROLLING SUCCESSOR  
 **Scope:** Cross-project management of important ChatGPT work sessions involving consequential, stateful, multi-step, multi-file, multi-decision, or continuity-sensitive work  

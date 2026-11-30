@@ -31,7 +31,9 @@ wbg_artifact:
 <!-- CoSyn repository file: CoSyn-Copyright-Page-Creator-v19.0.1.md | Filename version: 19.0.1 | Original file: cgs-v18.0.1-wbg-general-copyright-page-creator-v1.0.3.md | Original source status and version preserved -->
 
 
-# WBG Copyright Page Creator — v1.0.3
+# WBG Copyright Page Creator — v19.0.1
+**Version:** v19.0.1  
+**Original source version:** v1.0.3  
 
 **Status:** CANDIDATE / READY FOR PACKAGE INTEGRATION
 

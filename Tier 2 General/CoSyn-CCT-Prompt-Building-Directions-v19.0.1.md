@@ -3,7 +3,8 @@
 
 **Artifact:** `CoSyn-CCT-Prompt-Building-Directions-v19.0.1.md`
 **Original source artifact:** `cct-prompt-building-directions-v1.2.0-082126.md`  
-**Version:** 1.2.0
+**Version:** 19.0.1
+**Original source version:** v1.2.0  
 **Tier:** Tier 2 — User-specific operational prompt-development control
 **Status:** RATIFIED / ACTIVE
 **Scope:** Cross-project Claude Code TUI (CCT) prompt design, refinement, debugging, model selection, and rendering

@@ -1,5 +1,6 @@
 <!-- New filename: CoSyn-Governor-v19.0.2.md; source ratification v18.0.2 is preserved; this administrative rename does not ratify new substantive v19 governance. -->
-# Persona Governor — v18.0.2
+# Persona Governor — v19.0.2
+**Version:** v19.0.2  
 
 **Artifact:** `CoSyn-Governor-v19.0.2.md`  
 **Filename version:** 19.0.2  
@@ -8,7 +9,7 @@
 **Update Record:** 2026-09-17 — approved bounded per-turn enforcement delta; no unrelated governance change  
 **Role:** Constitutional protection and persona-enforcement profile for CGS Core  
 **Authority:** Subordinate to ratified `CoSyn-Constitution-v19.0.1.md`, platform/system requirements, and current explicit User authority  
-**Core Triad Status:** v18.0.2 Governor and Architect successors ratified; Constitution remains v18.0.1
+**Core Triad Status:** Current repository versions: Governor v19.0.2, Architect v19.0.2, Constitution v19.0.1; original source ratifications retained
 **Repository / Release / Bind / Runtime Status:** Not established by this artifact  
 **Created:** 2026-09-02  
 **Revised:** 2026-09-17  

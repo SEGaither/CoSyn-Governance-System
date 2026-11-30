@@ -1,7 +1,8 @@
 ---
-artifact_id: urn:cosyn:writing-team-personas:2.4.1
+artifact_id: urn:cosyn:writing-team-personas:19.0.1
+source_artifact_id: urn:cosyn:writing-team-personas:2.4.1
 artifact_title: Writing Team Personas
-artifact_version: 2.4.1
+artifact_version: 19.0.1
 artifact_type: Tier 2 / writing-process persona governance
 status: RATIFIED / ACTIVE
 ratified_date: 2026-09-18
@@ -11,12 +12,14 @@ package_version: 1.0.0
 supersedes: cgs-v17.0.0-wbg-general-writing-team-personas-v2.4.0.md
 ratification_authority: Explicit user instruction on 2026-09-18
 internet_dependency: required when remote professional-reference retrieval is needed
+source_artifact_version: 2.4.1
 ---
 <!-- CoSyn repository file: CoSyn-Writing-Team-Personas-v19.0.1.md | Filename version: 19.0.1 | Original file: Writing-Team-Personas-v2.4.1-ratified.md | Original source status and version preserved -->
 
 # Writing Team Personas
 
-**Version:** 2.4.1  
+**Version:** 19.0.1  
+**Original source version:** v2.4.1  
 **Status:** RATIFIED / ACTIVE  
 **Scope:** Writing, manuscript development, revision, evaluation, publishing, and persona-routed professional-reference work
 

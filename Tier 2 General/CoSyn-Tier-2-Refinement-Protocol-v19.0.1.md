@@ -3,7 +3,8 @@
 
 **Artifact:** `CoSyn-Tier-2-Refinement-Protocol-v19.0.1.md`  
 **Original source artifact:** `tier2-refinement-protocol-v1.1.0-082126.md`  
-**Version:** 1.1.0  
+**Version:** 19.0.1  
+**Original source version:** v1.1.0  
 **Tier:** Tier 2 — User-specific governance refinement workflow control  
 **Status:** RATIFIED / ACTIVE  
 **Scope:** Cross-project evaluation, promotion, refinement, ratification lifecycle, and demotion of Tier 2 operational artifacts from direct project/session evidence  

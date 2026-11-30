@@ -31,7 +31,9 @@ wbg_artifact:
 <!-- CoSyn repository file: CoSyn-Anti-Plagiarism-Check-v19.0.1.md | Filename version: 19.0.1 | Original file: cgs-v18.0.1-wbg-general-anti-plagiarism-check-v1.0.4.md | Original source status and version preserved -->
 
 
-# WBG Anti-Plagiarism Check — v1.0.4
+# WBG Anti-Plagiarism Check — v19.0.1
+**Version:** v19.0.1  
+**Original source version:** v1.0.4  
 
 **Status:** CANDIDATE / READY FOR PACKAGE INTEGRATION
 

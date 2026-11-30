@@ -1,5 +1,7 @@
 <!-- CoSyn repository file: CoSyn-Lock-v19.0.1.md | Filename version: 19.0.1 | Original file: cgs-v17.0.0-tier2-general-lock-v1.0.0.md | Original source status and version preserved -->
-# Lock v1.0.0
+# Lock v19.0.1
+**Version:** v19.0.1  
+**Original source version:** v1.0.0  
 
 **Tier:** 2 — User Control  
 **Status:** Active specification  

@@ -1,17 +1,21 @@
 ---
-artifact_id: urn:cosyn:wbg:writing-diagnostic-and-evaluation-protocol:1.0.3
+artifact_id: urn:cosyn:wbg:writing-diagnostic-and-evaluation-protocol:19.0.1
+source_artifact_id: urn:cosyn:wbg:writing-diagnostic-and-evaluation-protocol:1.0.3
 artifact_title: WBG Writing Diagnostic and Evaluation Protocol
-artifact_version: 1.0.3
+artifact_version: 19.0.1
 package_id: urn:cosyn:wbg:package:1.0.0
 package_version: 1.0.0
 artifact_type: Generic
 status: CANDIDATE / READY FOR PACKAGE INTEGRATION
 supersedes: cgs-v17.0.0-wbg-general-writing-diagnostic-and-evaluation-protocol-v1.0.2.md
 internet_dependency: required for source-validation and remote professional-reference retrieval
+source_artifact_version: 1.0.3
 ---
 <!-- CoSyn repository file: CoSyn-Writing-Diagnostic-and-Evaluation-Protocol-v19.0.1.md | Filename version: 19.0.1 | Original file: cgs-v18.0.1-wbg-general-writing-diagnostic-and-evaluation-protocol-v1.0.3.md | Original source status and version preserved -->
 
-# WBG Writing Diagnostic and Evaluation Protocol — v1.0.3
+# WBG Writing Diagnostic and Evaluation Protocol — v19.0.1
+**Version:** v19.0.1  
+**Original source version:** v1.0.3  
 
 ## 1. Purpose
 

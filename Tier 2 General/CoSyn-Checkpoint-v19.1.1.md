@@ -1,5 +1,6 @@
 <!-- CoSyn repository file: CoSyn-Checkpoint-v19.1.1.md | Filename version: 19.1.1 | Original file: Checkpoint v1.1.1.md | Original source status and version preserved -->
 # Checkpoint — Project Session Continuity
+**Version:** v19.1.1  
 
 **Artifact:** `CoSyn-Checkpoint-v19.1.1.md`  
 **Filename version:** 19.1.1  
@@ -9,7 +10,8 @@
 **Date:** 2026-11-25  
 **Scope:** In-session provenance checkpoints, verbatim Markdown conversation records, and planned or forced session continuation  
 **Consolidation sources:** `cosyn-tier2-provenance-and-verbatim-record-management-v1.0.1.md`; `cgs-v17.0.0-tier2-general-end-session-package-prompt-v1.2.1-110126.md`  
-**Canonical routing authority:** `CoSyn-Artifact-Index-v19.0.2.md`  
+**Canonical routing authority:** `CoSyn-Artifact-Index-vC19.3.5.md`  
+**Previous routing reference:** `CoSyn-Artifact-Index-v19.0.2.md`  
 **Repository:** https://github.com/SEGaither/CoSyn-Governance-System
 
 ## 1. Purpose and authority

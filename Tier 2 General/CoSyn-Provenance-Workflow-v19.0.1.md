@@ -3,7 +3,8 @@
 
 **Artifact:** `CoSyn-Provenance-Workflow-v19.0.1.md`  
 **Original source artifact:** `provenance-workflow-v1.1.0-082126.md`  
-**Version:** 1.1.0  
+**Version:** 19.0.1  
+**Original source version:** v1.1.0  
 **Status:** RATIFIED / ACTIVE  
 **Tier:** Tier 2 — User-specific provenance workflow control  
 **Scope:** Cross-project provenance record creation, maintenance, status-transition recording, and validation  

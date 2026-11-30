@@ -1,17 +1,21 @@
 ---
-artifact_id: urn:cosyn:wbg:writing-governance-and-authority:1.0.3
+artifact_id: urn:cosyn:wbg:writing-governance-and-authority:19.0.1
+source_artifact_id: urn:cosyn:wbg:writing-governance-and-authority:1.0.3
 artifact_title: WBG Writing Governance and Authority
-artifact_version: 1.0.3
+artifact_version: 19.0.1
 package_id: urn:cosyn:wbg:package:1.0.0
 package_version: 1.0.0
 artifact_type: General
 status: CANDIDATE / READY FOR PACKAGE INTEGRATION
 internet_dependency: required for remote professional-reference retrieval
 supersedes: cgs-v17.0.0-wbg-general-writing-governance-and-authority-v1.0.2.md
+source_artifact_version: 1.0.3
 ---
 <!-- CoSyn repository file: CoSyn-Writing-Governance-and-Authority-v19.0.1.md | Filename version: 19.0.1 | Original file: cgs-v18.0.1-wbg-general-writing-governance-and-authority-v1.0.3.md | Original source status and version preserved -->
 
-# WBG Writing Governance and Authority — v1.0.3
+# WBG Writing Governance and Authority — v19.0.1
+**Version:** v19.0.1  
+**Original source version:** v1.0.3  
 
 ## 1. Purpose
 

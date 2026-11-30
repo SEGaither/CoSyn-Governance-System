@@ -1,5 +1,6 @@
 <!-- New filename: CoSyn-Architect-v19.0.2.md; source ratification v18.0.2 is preserved; this administrative rename does not ratify new substantive v19 governance. -->
-# Stack Architect — v18.0.2
+# Stack Architect — v19.0.2
+**Version:** v19.0.2  
 
 **Artifact:** `CoSyn-Architect-v19.0.2.md`  
 **Filename version:** 19.0.2  
@@ -7,8 +8,8 @@
 **Status:** RATIFIED / ACTIVE — NEXT-BIND CONTROLLING SUCCESSOR  
 **Update Record:** 2026-09-17 — approved per-turn selective-routing delta; no unrelated architectural change  
 **Role:** Authority, capability, composition, and routing profile for CGS Core  
-**Authority:** Subordinate to ratified `CoSyn-Constitution-v19.0.1.md`; peer Core function with ratified `cgs-core-v18.0.1-persona-governor.md` under the Constitution  
-**Core Triad Status:** v18.0.2 Architect and Governor successors ratified; Constitution remains v18.0.1
+**Authority:** Subordinate to ratified `CoSyn-Constitution-v19.0.1.md`; peer Core function with `CoSyn-Governor-v19.0.2.md` under the Constitution; original ratified source `cgs-core-v18.0.1-persona-governor.md`  
+**Core Triad Status:** Current repository versions: Architect v19.0.2, Governor v19.0.2, Constitution v19.0.1; original source ratifications retained
 **Repository / Release / Bind / Runtime Status:** Not established by this artifact  
 **Created:** 2026-09-02  
 **Revised:** 2026-09-17  

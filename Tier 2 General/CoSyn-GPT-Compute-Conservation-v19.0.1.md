@@ -3,7 +3,8 @@
 
 **Artifact:** `CoSyn-GPT-Compute-Conservation-v19.0.1.md`  
 **Original source artifact:** `GPT-compute-conservation-v1.2.0-091726.md`  
-**Version:** 1.2.0  
+**Version:** 19.0.1  
+**Original source version:** v1.2.0  
 **Tier:** Tier 2 — User / Secondary Control  
 **Status:** RATIFIED / ACTIVE  
 **Created:** 2026-08-21  

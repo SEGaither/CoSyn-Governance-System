@@ -1,7 +1,8 @@
 ---
-artifact_id: urn:cosyn:general-fiction-drill-review-profile:1.3.0
+artifact_id: urn:cosyn:general-fiction-drill-review-profile:19.0.1
+source_artifact_id: urn:cosyn:general-fiction-drill-review-profile:1.3.0
 artifact_title: WBG General Fiction Drill Review Profile
-artifact_version: 1.3.0
+artifact_version: 19.0.1
 artifact_type: WBG General / fiction review profile
 status: RATIFIED / ACTIVE — LOCAL RENDERED ARTIFACT
 ratified_date: 2026-09-25
@@ -11,10 +12,13 @@ source_sha256: 0e1bb6cb084e196e14aaebea1f67f12bbf5355604befee6eba4a0a03c84da8f9
 repository_installation: NOT PERFORMED
 artifact_index_registration: NOT PERFORMED
 modification_authority: NONE by default
+source_artifact_version: 1.3.0
 ---
 <!-- CoSyn repository file: CoSyn-Fiction-Drill-Review-Profile-v19.0.1.md | Filename version: 19.0.1 | Original file: cgs-v18.0.1-wbg-general-fiction-drill-review-profile-v1.3.0-092526-ratified.md | Original source status and version preserved -->
 
-# WBG General Fiction Drill Review Profile — v1.3.0
+# WBG General Fiction Drill Review Profile — v19.0.1
+**Version:** v19.0.1  
+**Original source version:** v1.3.0  
 
 **Status:** RATIFIED / ACTIVE — LOCAL RENDERED ARTIFACT  
 **Scope:** General fiction: short stories, novellas, novels, and serialized or other sequential fiction  

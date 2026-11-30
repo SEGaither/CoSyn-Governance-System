@@ -1,17 +1,21 @@
 ---
-artifact_id: urn:cosyn:wbg:anti-ai-prose-signature-gate:1.1.0
+artifact_id: urn:cosyn:wbg:anti-ai-prose-signature-gate:19.0.1
+source_artifact_id: urn:cosyn:wbg:anti-ai-prose-signature-gate:1.1.0
 artifact_title: WBG Anti-AI Prose Signature Gate
-artifact_version: 1.1.0
+artifact_version: 19.0.1
 package_id: urn:cosyn:wbg:package:1.0.0
 package_version: 1.0.0
 artifact_type: Generic
 status: RATIFIED / ACTIVE / CURRENT
 supersedes: cgs-v18.0.1-wbg-general-writing-voice-style-and-naturalness-v1.0.1.md
 source_basis: User-provided Wikipedia AI Writing Reference captured 2026-09-21, selectively adapted for general prose use
+source_artifact_version: 1.1.0
 ---
 <!-- CoSyn repository file: CoSyn-Anti-AI-Prose-Signature-Gate-v19.0.1.md | Filename version: 19.0.1 | Original file: cgs-v18.0.1-wbg-general-anti-ai-prose-signature-gate-v1.1.0-092126-ratified.md | Original source status and version preserved -->
 
-# WBG Anti-AI Prose Signature Gate — v1.1.0
+# WBG Anti-AI Prose Signature Gate — v19.0.1
+**Version:** v19.0.1  
+**Original source version:** v1.1.0  
 
 ## 1. Purpose
 

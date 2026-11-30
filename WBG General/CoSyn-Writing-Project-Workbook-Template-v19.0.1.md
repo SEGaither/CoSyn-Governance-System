@@ -1,16 +1,20 @@
 ---
-artifact_id: urn:cosyn:wbg:writing-project-workbook-template:1.0.1
+artifact_id: urn:cosyn:wbg:writing-project-workbook-template:19.0.1
+source_artifact_id: urn:cosyn:wbg:writing-project-workbook-template:1.0.1
 artifact_title: WBG Writing Project Workbook Template
-artifact_version: 1.0.1
+artifact_version: 19.0.1
 package_id: urn:cosyn:wbg:package:1.0.0
 package_version: 1.0.0
 artifact_type: Template
 status: PROPOSED / READY FOR USER REVIEW
 internet_dependency: required for remote professional-reference retrieval
+source_artifact_version: 1.0.1
 ---
 <!-- CoSyn repository file: CoSyn-Writing-Project-Workbook-Template-v19.0.1.md | Filename version: 19.0.1 | Original file: cgs-v18.0.1-wbg-general-writing-project-workbook-template-v1.0.1.md | Source status and version preserved -->
 
 # WBG Writing Project Workbook Template
+**Version:** v19.0.1  
+**Original source version:** v1.0.1  
 
 Use this template to instantiate project-specific writing governance after the mandatory WBG Project Governance Q&A.
 

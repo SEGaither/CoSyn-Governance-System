@@ -3,7 +3,8 @@
 
 **Artifact:** `CoSyn-Git-Repository-Change-Safety-Protocol-v19.0.1.md`
 **Original source artifact:** `git-repository-change-safety-protocol-v1.0.0-082126.md`  
-**Version:** 1.0.0
+**Version:** 19.0.1
+**Original source version:** v1.0.0  
 **Tier:** Tier 2 — User / Secondary Control
 **Status:** RATIFIED / ACTIVE
 **Scope:** Cross-project safety protocol for LLM-directed, LLM-assisted, or user-executed Git repository inspection and change workflows.

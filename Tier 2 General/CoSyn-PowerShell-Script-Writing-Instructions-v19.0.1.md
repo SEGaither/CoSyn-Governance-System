@@ -1,7 +1,8 @@
 <!-- CoSyn repository file: CoSyn-PowerShell-Script-Writing-Instructions-v19.0.1.md | Filename version: 19.0.1 | Original file: cgs-v17.0.0-tier2-general-powershell-script-writing-instructions-v1.1.1-082626.md | Original source status and version preserved -->
 # PowerShell Script-Writing Instructions
 
-**Version:** v1.1.1  
+**Version:** 19.0.1  
+**Original source version:** v1.1.1  
 **Date:** 2026-08-26  
 **Status:** RATIFIED / ACTIVE / TIER 2 OPERATIONAL CONTROL  
 **Scope:** ChatGPT-generated PowerShell scripts for user execution  
