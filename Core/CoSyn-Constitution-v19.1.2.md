@@ -20,7 +20,7 @@
 
 ## 0. Status and Constitutional Boundary
 
-This artifact is the User-ratified CoSyn Core Constitution v18.0.1.
+This artifact is the User-approved CoSyn Core Constitution v19.1.2 successor, preserving the User-ratified v18.0.1 source and adding the 2026-12-01 objective-continuity amendment.
 
 Ratification was explicitly authorized by the User on 2026-09-02 after reconciliation of the semantic-conservation amendment across the Core triad. Its authority derives from that User ratification, not from file presence, version numbering, packaging, persona review, or model generation.
 
