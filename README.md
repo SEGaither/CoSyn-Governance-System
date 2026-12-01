@@ -510,6 +510,15 @@ That detail is available when it is useful.
 
 It should not be imposed on people who simply want the AI to work better.
 
+## Development evidence for maintainers
+
+Development case studies and supporting evidence are kept separate from the canonical governance startup route.
+
+- [Goal-Directed Anticipatory Reasoning — development record](Development%20Records/Goal-Directed%20Anticipatory%20Reasoning/CoSyn-GDAR-Development-Record-v1.0.0.md)
+- [Human–AI Collaboration Case 001 — preserved evidence source](Development%20Records/Goal-Directed%20Anticipatory%20Reasoning/Human-AI-Collaboration-Case-001-v1.0.0.md)
+
+These records describe observed behavior, source limitations, proposed tests, and candidate governance implications. They are not ratified instructions and are not automatic startup dependencies.
+
 ## The Basic Idea
 
 CoSyn is not trying to make AI more complicated.
