@@ -1,11 +1,11 @@
 # CoSyn Artifact Index
 
-**Artifact:** `CoSyn-Artifact-Index-vC19.5.6.md`  
-**Filename version:** vC19.5.6 (joint substantive revision: AI and author counters each advanced one at User direction; C marks approved canonical status)  
-**Previous index version:** vC19.4.5  
-**Status:** RATIFIED / ACTIVE / CANONICAL ROUTING INDEX — User-approved December 1, 2026 joint objective-continuity amendment routing; prior source ratification retained  
+**Artifact:** `CoSyn-Artifact-Index-vC19.6.7.md`  
+**Filename version:** vC19.6.7 (joint substantive revision: AI integration and User-led change indexed independently; C marks approved canonical status)  
+**Previous index version:** vC19.5.6  
+**Status:** RATIFIED / ACTIVE / CANONICAL ROUTING INDEX — User-directed Guppi objective-based reasoning revision and dual-repository synchronization; prior source ratification retained  
 **Date:** 2026-12-01  
-**Supersedes:** `CoSyn-Artifact-Index-vC19.4.5.md`  
+**Supersedes:** `CoSyn-Artifact-Index-vC19.5.6.md`  
 **Canonical repository:** https://github.com/SEGaither/CoSyn-Governance-System  
 **Repository observation:** `CoSyn-Checkpoint-v19.1.1.md` contains the originally ratified Checkpoint v1.1.1 source for consolidated continuity operations. Superseded sources, older indexes and historical copies are preserved in the private archive, not the public working tree.  
 **Purpose:** Identify the minimum applicable canonical source files for the current task. This is a routing directory, not a repository-maintenance ledger.
@@ -36,7 +36,7 @@ Public paths are relative to `SEGaither/CoSyn-Governance-System`. A path prefixe
 | `Core/CoSyn-Constitution-v19.1.2.md` | BOUND-BASELINE | PROJECT-CACHE | CoSyn constitutional baseline; objective continuity §5.6 | — |
 | `Core/CoSyn-Governor-v19.0.2.md` | BOUND-BASELINE | PROJECT-CACHE | Persona governance baseline | Constitution v18.0.1 |
 | `Core/CoSyn-Architect-v19.0.2.md` | BOUND-BASELINE | PROJECT-CACHE | Stack/authority and routing baseline | Constitution v18.0.1; Persona Governor v18.0.2 |
-| `Tier 2 General/CoSyn-Guppi-v19.0.1.md` | BOUND-BASELINE | PROJECT-CACHE | Normal cross-project Guppi identity and response baseline; do not replace explicitly selected specialist identity | — |
+| `Tier 2 General/CoSyn-Guppi-v19.1.2.md` | BOUND-BASELINE | PROJECT-CACHE | Normal cross-project Guppi identity and response baseline, including objective-based reasoning §6.1; do not replace explicitly selected specialist identity | Constitution v19.1.2; Work Session Management v19.1.2 when applicable |
 | `SEGaither/CoSyn-Personal-Governance:Tier 2 Personal/CoSyn-Personal-Response-Instructions-v19.0.1.md` | BOUND-BASELINE | PROJECT-CACHE | Cross-project response rules | — |
 | `SEGaither/CoSyn-Personal-Governance:Tier 2 Personal/CoSyn-Zero-vC19.2.1.md` | CONDITIONAL | PROJECT-CACHE | Zero selected as session lead; task-first application of engineering expertise where actually needed | — |
 | `SEGaither/CoSyn-Personal-Governance:Tier 2 Personal/CoSyn-Ziggy-v19.0.1.md` | CONDITIONAL | PROJECT-CACHE | Ziggy requested; reflective reasoning, personal judgment, continuity-aware self-improvement | — |
@@ -44,7 +44,7 @@ Public paths are relative to `SEGaither/CoSyn-Governance-System`. A path prefixe
 | `Tier 2 General/CoSyn-Tier-2-Refinement-Protocol-v19.0.1.md` | CONDITIONAL | PROJECT-CACHE | User requests Tier 2 governance refinement, promotion, or ratification review | — |
 | `Tier 2 General/CoSyn-Provenance-Workflow-v19.0.1.md` | CONDITIONAL | PROJECT-CACHE | Provenance record creation or maintenance; source-specific workflow when not displaced by consolidated Checkpoint | — |
 | `Tier 2 General/CoSyn-Checkpoint-v19.1.1.md` | CONDITIONAL | PROJECT-CACHE | `checkpoint` invocation; provenance checkpoints, living verbatim session records, end-session continuation packages, and related continuity management | Constitution v18.0.1 |
-| `Tier 2 General/CoSyn-Work-Session-Management-v19.1.2.md` | CONDITIONAL | PROJECT-CACHE | Consequential stateful/multistep work, objective-continuity recovery, team routing or continuity handoff | Constitution v19.1.2; Guppi public v19.0.1 (source substantive v1.3.17); Git safety protocol (source-declared; resolve if relevant) |
+| `Tier 2 General/CoSyn-Work-Session-Management-v19.1.2.md` | CONDITIONAL | PROJECT-CACHE | Consequential stateful/multistep work, objective-continuity recovery, team routing or continuity handoff | Constitution v19.1.2; Guppi public v19.1.2 (source substantive v1.3.17 + objective-based reasoning §6.1); Git safety protocol (source-declared; resolve if relevant) |
 | `Tier 2 General/CoSyn-Git-Repository-Change-Safety-Protocol-v19.0.1.md` | CONDITIONAL | SESSION-ONLY | Git inspection or mutation, commits, branches, history, reset/push | — |
 | `Tier 2 General/CoSyn-File-Versioning-Instructions-v19.1.1.md` | CONDITIONAL | PROJECT-CACHE | Creating or revising versioned files; canonical designation, lineage, version indexes, provenance | — |
 | `Tier 2 General/CoSyn-GPT-Compute-Conservation-v19.0.1.md` | CONDITIONAL | PROJECT-CACHE | Execute an already approved/established plan in ChatGPT | — |
@@ -69,7 +69,7 @@ Public paths are relative to `SEGaither/CoSyn-Governance-System`. A path prefixe
 
 ## 3. Available but not automatically authoritative
 
-- **Guppi baseline public copy:** `Tier 2 General/CoSyn-Guppi-v19.0.1.md` is the current public retrieval route; its blob matches the private `Tier 2 Personal/CoSyn-Guppi-v19.0.1.md` copy exactly at installation. Do not load both as separate baseline instructions or treat the copy as a new persona ratification.
+- **Guppi baseline public copy:** `Tier 2 General/CoSyn-Guppi-v19.1.2.md` is the current public retrieval route; its blob matches the private `Tier 2 Personal/CoSyn-Guppi-v19.1.2.md` copy exactly at installation. Do not load both as separate baseline instructions or treat the private copy as a separate persona ratification.
 
 - **Superseded provenance/verbatim source:** preserved in the private historical archive; **NEVER-NORMAL** as an active load route. `CoSyn-Checkpoint-v19.1.1.md` governs the consolidated functions.
 - **Superseded end-session source:** preserved in the private historical archive, not an active load route. `CoSyn-Checkpoint-v19.1.1.md` governs the consolidated functions.
@@ -94,3 +94,5 @@ Public paths are relative to `SEGaither/CoSyn-Governance-System`. A path prefixe
 - Index vC19.4.5 changed the Guppi baseline route to the exact public Tier 2 General copy installed December 1, 2026. The private original remains preserved; identical content was verified. No persona or other governance amendment was implied.
 
 - Index vC19.5.6 records the User-authorized joint substantive objective-continuity amendment, routing `Core/CoSyn-Constitution-v19.1.2.md` and `Tier 2 General/CoSyn-Work-Session-Management-v19.1.2.md`. The author originated and approved the conceptual obligation; the AI developed and integrated the text. Both independent revision counters advance one by explicit User instruction. The superseded v19.0.1 source files and vC19.4.5 Index remain recoverable in Git history; unrelated routes are unchanged.
+
+- Index vC19.6.7 routes the User-authorized Guppi objective-based reasoning refinement `Tier 2 General/CoSyn-Guppi-v19.1.2.md` and records its byte-identical private copy under `SEGaither/CoSyn-Personal-Governance:Tier 2 Personal/CoSyn-Guppi-v19.1.2.md`. The author supplied the governing objective and requested joint credit; AI drafted and installed the small persona reference. Other routes remain unchanged.
